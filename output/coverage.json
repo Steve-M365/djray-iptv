@@ -1,0 +1,205 @@
+{
+  "generated": "2027-01-01T21:35:28Z",
+  "epg_channels": 4068,
+  "programmes": 317433,
+  "matched_channels": 4555,
+  "total_channels": 23830,
+  "coverage_pct": 19.1,
+  "by_source": {
+    "dearbulut": {
+      "channels": 9565,
+      "matched": 1160,
+      "coverage_pct": 12.1
+    },
+    "Rakuten TV": {
+      "channels": 2798,
+      "matched": 191,
+      "coverage_pct": 6.8
+    },
+    "Vortexo": {
+      "channels": 2253,
+      "matched": 2113,
+      "coverage_pct": 93.8
+    },
+    "apsattv": {
+      "channels": 1318,
+      "matched": 0,
+      "coverage_pct": 0.0
+    },
+    "LG Channels": {
+      "channels": 1260,
+      "matched": 36,
+      "coverage_pct": 2.9
+    },
+    "Samsung TV Plus": {
+      "channels": 947,
+      "matched": 533,
+      "coverage_pct": 56.3
+    },
+    "DaddyLive": {
+      "channels": 920,
+      "matched": 20,
+      "coverage_pct": 2.2
+    },
+    "TCL TV": {
+      "channels": 877,
+      "matched": 3,
+      "coverage_pct": 0.3
+    },
+    "LocalNow": {
+      "channels": 442,
+      "matched": 16,
+      "coverage_pct": 3.6
+    },
+    "Vidaa": {
+      "channels": 442,
+      "matched": 38,
+      "coverage_pct": 8.6
+    },
+    "Roku Channel": {
+      "channels": 373,
+      "matched": 340,
+      "coverage_pct": 91.2
+    },
+    "DistroTV": {
+      "channels": 323,
+      "matched": 1,
+      "coverage_pct": 0.3
+    },
+    "Vizio WatchFree+": {
+      "channels": 257,
+      "matched": 9,
+      "coverage_pct": 3.5
+    },
+    "WhaleTV": {
+      "channels": 256,
+      "matched": 15,
+      "coverage_pct": 5.9
+    },
+    "RedeiTV": {
+      "channels": 245,
+      "matched": 0,
+      "coverage_pct": 0.0
+    },
+    "Xiaomi": {
+      "channels": 216,
+      "matched": 1,
+      "coverage_pct": 0.5
+    },
+    "MetaX": {
+      "channels": 157,
+      "matched": 1,
+      "coverage_pct": 0.6
+    },
+    "MovieArk": {
+      "channels": 140,
+      "matched": 3,
+      "coverage_pct": 2.1
+    },
+    "HP TV+": {
+      "channels": 134,
+      "matched": 0,
+      "coverage_pct": 0.0
+    },
+    "SportsTV": {
+      "channels": 124,
+      "matched": 0,
+      "coverage_pct": 0.0
+    },
+    "Tablo": {
+      "channels": 103,
+      "matched": 5,
+      "coverage_pct": 4.9
+    },
+    "Amazon Fire TV": {
+      "channels": 99,
+      "matched": 6,
+      "coverage_pct": 6.1
+    },
+    "SoulTV": {
+      "channels": 90,
+      "matched": 0,
+      "coverage_pct": 0.0
+    },
+    "FreeTV": {
+      "channels": 80,
+      "matched": 0,
+      "coverage_pct": 0.0
+    },
+    "Rewarded.tv": {
+      "channels": 73,
+      "matched": 0,
+      "coverage_pct": 0.0
+    },
+    "KlowdTV": {
+      "channels": 63,
+      "matched": 8,
+      "coverage_pct": 12.7
+    },
+    "10 FAST": {
+      "channels": 45,
+      "matched": 34,
+      "coverage_pct": 75.6
+    },
+    "Kogan TV+": {
+      "channels": 36,
+      "matched": 6,
+      "coverage_pct": 16.7
+    },
+    "Zeasn": {
+      "channels": 31,
+      "matched": 1,
+      "coverage_pct": 3.2
+    },
+    "9Now FAST": {
+      "channels": 30,
+      "matched": 1,
+      "coverage_pct": 3.3
+    },
+    "Orka TV": {
+      "channels": 29,
+      "matched": 0,
+      "coverage_pct": 0.0
+    },
+    "Cineverse": {
+      "channels": 26,
+      "matched": 5,
+      "coverage_pct": 19.2
+    },
+    "OlhosnaTV": {
+      "channels": 24,
+      "matched": 0,
+      "coverage_pct": 0.0
+    },
+    "IGOCast": {
+      "channels": 19,
+      "matched": 2,
+      "coverage_pct": 10.5
+    },
+    "FreeMoviesPlus": {
+      "channels": 16,
+      "matched": 0,
+      "coverage_pct": 0.0
+    },
+    "Fetch TV": {
+      "channels": 9,
+      "matched": 7,
+      "coverage_pct": 77.8
+    },
+    "Veely": {
+      "channels": 6,
+      "matched": 0,
+      "coverage_pct": 0.0
+    },
+    "Galaxy TV": {
+      "channels": 3,
+      "matched": 0,
+      "coverage_pct": 0.0
+    },
+    "Xumo Play": {
+      "channels": 1,
+      "matched": 0,
+      "coverage_pct": 0.0
+    }
+  }
+}
